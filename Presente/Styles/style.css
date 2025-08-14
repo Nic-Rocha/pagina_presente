@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Alumni+Sans+Pinstripe:ital@0;1&family=Coiny&family=Comic+Relief:wght@400;700&family=DynaPuff:wght@400..700&family=Fascinate+Inline&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+:root {
+  --cor-principal:#FEF5EF;
+  --cor-segundaria:#00296b;
+  --cor-terciaria:#ffd500;
+  --cor-quartenaria:#fdc500;
+  --cor-quintenaria: #00509d;
+
+} body {
+background-color: var(--cor-principal);
+justify-content: space-between;
+height: 100vh;
+ box-sizing: border-box;
+
+} .cabecalho{
+  background-color:var(--cor-segundaria) ;
+  height: 64px;
+  align-items: center;
+  padding: 18px;
+} .navegacao{
+  padding: 18px;
+   font-family: "Alumni Sans Pinstripe", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+  color: var(--cor-principal);
+  text-decoration: none;
+  font-size: 26px;
+}.navegacao:hover{
+ color:var(--cor-terciaria);
+ text-decoration: underline;
+
+} .apresentacao {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin:8%;
+
+} .apresentacao_2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin:5%;
+  flex-direction: column;
+
+}.negrito {
+  color:var(--cor-segundaria)
+} .texto_geral {
+  width: 90%;
+  font-size: 30px;
+  font-family: "Comic Relief", system-ui;
+  font-weight: 400;
+  font-style: normal;
+
+}.vocativo {
+color:var(--cor-quintenaria) ;
+
+}.texto_geral2{ width: 100%;
+  font-size: 16px;
+  font-family: "Comic Relief", system-ui;
+  font-weight: 400;
+  font-style: normal;
+ color: var(--cor-quartenaria);
+ 
+
+}.destinario{
+padding: 0px 0px 36px 0px;
+text-align: center;
+color: var(--cor-segundaria);
+
+}.assinatura{
+width: 20%;
+  font-size: 16px;
+  font-family: "Comic Relief", system-ui;
+  font-weight: 400;
+  font-style: normal;
+ justify-content: end;
+ color:var(--cor-terciaria);
+
+}.texto_dois{
+  color: #E4BB97;
+
+}.ft {
+width: 50%;
+height: 1%;
+padding: 2%;
+
+} .container {
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+}.fotos {
+width: 33%;
+height: 2%;
+padding: 2% 10% 2% 2%;
+
+}.rodape{
+  background-color: var(--cor-segundaria);
+  padding: 18px;
+  text-align: center;
+  font-family: "Alumni Sans Pinstripe", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--cor-principal);
+  position: sticky;
+} .contador_duracao{
+  width: 30%;
+  font-size: 16px;
+  font-family: "Comic Relief", system-ui;
+  font-weight: 400;
+  font-style: normal;
+ text-align: center;
+ color:var(--cor-terciaria);
+ padding: 90px 0px 0px 12px;
+
+}  @media (max-width: 1200px){
+     .cabecalho{
+      padding: 5% 1% 1% 5%;
+
+     } .navegacao {
+    justify-content:center;
+      
+     }.apresentacao, .apresentacao_2{
+     display: flex;
+     flex-direction: column-reverse;
+     padding: 5%;
+     
+     } .texto_geral, .texto_geral2, .destinario, .assinatura, .texto_dois, .container {
+      width:100%;
+
+    
+}
+}

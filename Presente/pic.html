@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha_carta</title>
+  <link rel="stylesheet" href="./Styles/style.css">
+</head>
+<body>
+  <header class="cabecalho">
+<nav>
+  <a class="navegacao" href="index.html">Presente</a>
+  <a class="navegacao" href="text.html">Carta</a>
+  <a class="navegacao" href="pic.html">Fotos</a>
+</nav>
+  </header>
+
+<main class="apresentacao_2"> 
+  <section class="container">
+<img class="fotos" src="./Assets/fotos_p (4).png" alt="1f">
+<img class="fotos" src="./Assets/fotos_p (4).png" alt="2f">
+<img class="fotos" src="./Assets/fotos_p (4).png" alt="3f">
+<img class="fotos" src="./Assets/fotos_p (4).png" alt="4f">
+<img class="fotos" src="./Assets/fotos_p (4).png" alt="5f">
+<img class="fotos" src="./Assets/fotos_p (4).png" alt="6f">
+<img class="fotos" src="./Assets/fotos_p (4).png" alt="7f">
+<img class="fotos" src="./Assets/fotos_p (4).png" alt="8f">
+<img class="fotos" src="./Assets/fotos_p (4).png" alt="9f">
+</section>
+
+<div class="contador_duracao" id="contador"></div>
+
+<script>
+function contagemDetalhada() {
+  const dataInicio = new Date("0000-00-00");
+  const hoje = new Date();
+
+  let anos = hoje.getFullYear() - dataInicio.getFullYear();
+  let meses = hoje.getMonth() - dataInicio.getMonth();
+  let dias = hoje.getDate() - dataInicio.getDate();
+
+ 
+  if (dias < 0) {
+    meses--;
+    const ultimoDiaMesAnterior = new Date(hoje.getFullYear(), hoje.getMonth(), 0).getDate();
+    dias += ultimoDiaMesAnterior;
+  }
+  if (meses < 0) {
+    anos--;
+    meses += 12;
+  }
+
+  document.getElementById("contador").textContent =
+    `Ocorre há: ${anos} ano${anos !== 1 ? 's' : ''}, ${meses} mes${meses !== 1 ? 'es' : ''} e ${dias} dia${dias !== 1 ? 's' : ''}.`;
+}
+
+contagemDetalhada();
+setInterval(contagemDetalhada, 1000 * 60 * 60 * 24); 
+</script>
+
+</main>
+
+<footer class="rodape"> 
+    <h1>...♡...</h1>
+
+  </footer>
+
+</body>
+</html>
